@@ -1,7 +1,7 @@
 # Workshop první pomoci pro rodiče
 
 > Průběžný pracovní dokument pro Marka Luskače a navazující práci v repozitáři.
-> Poslední aktualizace: 2026-11-23 (Europe/Prague).
+> Poslední aktualizace: 2026-11-30 (Europe/Prague).
 > Stav: příprava nabídky a ekonomiky; prodej ani rezervace prostoru zatím nejsou potvrzené.
 > Soubor v repozitáři: docs/WORKSHOP_RODICE.md (marekcollabs-byte/PP-landing).
 > Plánovaná stránka: https://www.prvnipomoc.eu/workshop
@@ -412,3 +412,13 @@ Tento zápis nahrazuje dřívější plán otevřených voucherů bez termínu. 
 - Z landing page odstraněna tlačítka ke stažení, upraven postup darování i FAQ. Dvě PDF odstraněna z veřejné cesty workshop/poukazy/; soubory má Marek nahrát přímo do SimpleShopu a přes košík připojit ke správným termínovým variantám. E-book zůstává připojený.
 - Nastavení a skutečné doručení v SimpleShopu provádí Marek; zatím neověřeno. Před spuštěním zkontrolovat placenou objednávkou správný poukaz, e-book a e-mail. Veřejné prodeje zůstávají ve stavu přípravy.
 - Žádné poukazové kódy, další uplatnění ani změna termínové kapacity. Účast ověřuje zaplacená objednávka.
+
+
+## 21. Dokončení prodejních textů — 30. 11. 2026
+
+- Marek změnil začátek obou termínů na 15:00; tříhodinový program končí v 18:00. Upraveny texty webu i termíny potvrzení konání v obchodních podmínkách (verze 1.3). Nastavení variant a e-mailů SimpleShopu a výměnu již nahraných poukazů za soubory s novým časem musí Marek provést zvlášť. Dosavadní poukazy obsahují 17:00–20:00.
+- Odstraněny pracovní texty o testování, předběžné ceně a budoucím doplnění obsahu, odstraněno noindex. Cena 1 990 Kč pro dvě osoby, maximum 10 dvojic a minimum 6 zůstávají. Rezervace sálu stále není potvrzena; místo na webu uvedeno jako plánované.
+- E-book byl v seznamu zahrnut; nově explicitně bonus zdarma v úvodu, ceně, vlastní sekci a FAQ. Doručení po potvrzení platby.
+- FAQ: samostatný příchod možný za stejnou cenu s pomocí při spárování; příchod s miminkem vždy předem domluvit před nákupem. Žádné automatické povolení dětí.
+- Marek potvrdil úspěšný test: po ručním označení platby dorazilo potvrzení, voucher a ebook; Stripe znovu testovat nechce. Uvedl rovněž, že bonus nevytváří další nákup. Jde o potvrzení od uživatele; kontrola počtu Meta událostí nebyla v tomto úkolu provedena. Měření ani webhooky nejsou upravovány.
+- Před reklamami zbývá potvrzení sálu, dostupnosti vybavení a kolegy, sjednocení času v SimpleShopu a poukazech, finální kontrola vloženého formuláře a jeho testovacího režimu.
