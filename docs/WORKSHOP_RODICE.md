@@ -2,7 +2,7 @@
 
 > Průběžný pracovní dokument pro Marka Luskače a navazující práci v repozitáři.
 > Poslední aktualizace: 2026-12-01 (Europe/Prague).
-> Stav: web dokončen; nastavení časů a poukazů SimpleShopu potvrzeno Markem. Rezervace sálu, vybavení a spuštění reklam zatím nepotvrzené.
+> Stav: web dokončen; nastavení časů a poukazů SimpleShopu potvrzeno Markem. Sál i finální domluva s kolegou potvrzeny Markem. Vybavení a spuštění reklam zatím nepotvrzené.
 > Soubor v repozitáři: docs/WORKSHOP_RODICE.md (marekcollabs-byte/PP-landing).
 > Prodejní stránka: https://www.prvnipomoc.eu/workshop
 
@@ -29,8 +29,8 @@ Komunikace: přímá, lidská, praktická, odborně přesná. Slibovat konkrétn
 - Termíny: **8. a 15. ledna 2027, vždy 15:00–18:00**, český čas. Původních 17:00–20:00 je překonáno.
 - Cena: **1 990 Kč za balíček až pro dvě dospělé osoby**, konečná; Marek není plátce DPH. Samostatný příchod za stejnou cenu, s pomocí při vytvoření dvojice.
 - Maximum **10 dvojic / 20 dospělých**, dva instruktoři. Požadavek na pět figurín; zápůjčka či koupě zatím nepotvrzena.
-- Marek + domluvený kolega záchranář se zkušeností z výjezdů i dispečinku. Finální dostupnost na oba termíny a honorář do Markova limitu 2 000 Kč ještě nejsou doložené.
-- Plánované místo: malý sál SC Bonaparte, Slavkov u Brna. Připraven e-mail pro pana Sovadinu na oba termíny od 15:00; odeslání ani potvrzení rezervace Marek zatím neoznámil.
+- Marek + kolega záchranář se zkušeností z výjezdů i dispečinku. **Finální domluvu s kolegou Marek potvrdil 1. 12. 2026 jako vyřešenou.** Přesnou konečnou částku honoráře neuvedl; dřívější limit byl 2 000 Kč za termín.
+- Místo: **malý sál SC Bonaparte, Slavkov u Brna. Marek potvrdil 1. 12. 2026, že sál je zařízený** pro plánované workshopy. Konečnou cenu a podrobnosti pronájmu v konverzaci nedoplnil.
 - V ceně je **e-book První pomoc u dětí zdarma**, doručení po potvrzení úhrady. Platby Stripe nebo převod u KB; organizační komunikace přes marekcollabs@gmail.com.
 - Darování: nákup stávající termínové varianty, příslušný poukaz k vytištění po úhradě. Žádné otevřené vouchery, další uplatnění ani oddělený sklad.
 - Minimum **6 plně zaplacených balíčků** na termín. Rozhodnutí o konání nejpozději 7 dní předem: 1. 1. 2027 v 15:00 pro první termín, 8. 1. 2027 v 15:00 pro druhý.
@@ -47,7 +47,9 @@ Komunikace: přímá, lidská, praktická, odborně přesná. Slibovat konkrétn
 | Poukazy | Dvě PNG s časem 15:00–18:00, uložené aktualizované verze; 1. 12. Marek potvrdil připravené poukazy v SimpleShopu |
 | Doručení | Marek otestoval ruční označení úhrady: přišlo potvrzení, voucher a e-book |
 | Stripe | Používán u e-booku; na Markovo přání bez dalšího samostatného testu workshopu |
-| Sál / figuríny / kolega | Finální potvrzení zatím chybí |
+| Sál SC Bonaparte | Zařízeno, potvrzeno Markem 1. 12. 2026 |
+| Druhý instruktor | Finální domluva hotová, potvrzeno Markem 1. 12. 2026 |
+| Figuríny | Dostupnost a cena zatím nepotvrzené |
 | Osnova | Tříhodinový formát; minutový plán, rozdělení stanovišť a inventář otevřené |
 | Reklamy | Lze připravovat a natáčet; jejich spuštění ani výsledky zatím nebyly potvrzeny |
 
@@ -174,7 +176,7 @@ Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevř
 - Co si vyzkouší: dušení, vědomí a dýchání, resuscitaci dítěte, spolupráci a volání 155; dále krvácení, popáleniny a dotazy. Detailní rozsah rozpracovat do osnovy.
 - Pro koho: rodiče, nastávající rodiče, prarodiče a další pečující, bez nutnosti předchozích znalostí.
 - Kdo vede: Marek + kolega záchranář; jméno kolegy a veřejné představení dosud nedodané.
-- Kdy: 8. nebo 15. 1. 2027, 15:00–18:00. Místo plánované SC Bonaparte; rezervaci potvrdit.
+- Kdy: 8. nebo 15. 1. 2027, 15:00–18:00. Místo SC Bonaparte; zajištění sálu potvrzeno Markem 1. 12. 2026.
 - Kapacita: nejvýše 10 dvojic, dva instruktoři.
 - Cena: 1 990 Kč až pro dva, pomůcky a e-book zdarma v ceně. E-book elektronicky po úhradě.
 - Dárek: kupující vybere konkrétní termín a dostane odpovídající poukaz po úhradě. Kupujícímu chodí organizační zprávy. Jméno hlavního účastníka může doplnit e-mailem s číslem dokladu; druhého účastníka nemusí jmenovat předem.
@@ -186,9 +188,9 @@ Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevř
 |---|---|
 | Web, cena, termíny, kapacita a pravidla | Hotovo v nabídce |
 | Objednávka, poukazy a e-book | Připojeno, doručení ověřeno Markem po ruční úhradě; nové časy a poukazy potvrzeny 1. 12. |
-| Rezervace SC Bonaparte | Poptávkový e-mail připraven; odeslání a odpověď nepotvrzené |
+| Rezervace SC Bonaparte | Vyřešeno, potvrzení Marka 1. 12. 2026 |
 | Pět figurín a další materiál | Potvrdit dostupnost a celkovou cenu |
-| Druhý instruktor | Potvrdit oba termíny a honorář |
+| Druhý instruktor | Finální domluva vyřešena, potvrzení Marka 1. 12. 2026 |
 | Minutová osnova / stanoviště | Dopracovat |
 | Vypnutí testovacího režimu, úklid testů, sklad | Dokončení není samostatně potvrzené |
 | Právní nastavení formuláře | Ověřit informační text GDPR, platební tlačítko a trvalou kopii podmínek u objednávky |
@@ -207,12 +209,11 @@ Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevř
 
 ## 12. Nejbližší chybějící vstupy
 
-1. Potvrdit sál na oba termíny včetně času na přípravu před 15:00, ceny a storna.
-2. Zajistit pět figurín v Brně/okolí a sepsat dostupné další pomůcky.
-3. Potvrdit kolegu na oba termíny a honorář.
-4. Uzavřít skutečné náklady; ověřit ekonomiku i při schváleném minimu šesti dvojic.
-5. Dokončit provozní a formulářové kontroly uvedené v oddílu 10.
-6. Připravit reklamy a finální osnovu. Nepředpokládat, že už kampaň běží.
+1. Zajistit pět figurín v Brně/okolí a sepsat dostupné další pomůcky.
+2. Doplnit konečné částky nákladů do rozpočtu; sál a kolega jsou už domluvené, jejich přesné konečné ceny v dokumentaci nejsou uvedené.
+3. Dokončit provozní a formulářové kontroly uvedené v oddílu 10.
+4. Připravit reklamy a finální osnovu. Nepředpokládat, že už kampaň běží.
+5. Při další úpravě webu a poukazů odstranit již překonané označení místa jako plánovaného. Tento úkol mění jen dokumentaci.
 
 
 
@@ -402,3 +403,11 @@ Tento zápis nahrazuje dřívější plán otevřených voucherů bez termínu. 
 - Dřívější úspěšný test doručení potvrzení, voucheru a e-booku po ručním označení platby zůstává platným zaznamenaným testem. Nový test obou variant po výměně souborů, vypnutí testovacího režimu a úklid testů Marek samostatně nepotvrdil.
 - Rezervace sálu, figuríny, finální dohoda s kolegou, případné odeslání poptávky panu Sovadinovi a spuštění reklam nejsou dosud potvrzené.
 - Na Markův pokyn doplněna tato historie a sjednoceny úvodní přehledy, FAQ a seznam otevřených úkolů; odstraněny rozpory o starém čase, nepotvrzené ceně a nenastaveném prodeji. Tato změna upravuje pouze projektovou dokumentaci, nikoliv web, SimpleShop nebo reklamní účty.
+
+
+## 23. Potvrzení sálu a kolegy — 1. 12. 2026
+
+- Marek potvrdil: **sál je zařízený a finální domluva s kolegou je hotová**. Oba body jsou uzavřené pro plánované workshopy 8. a 15. 1. 2027 od 15:00.
+- Aktualizovány aktuální přehledy a seznam úkolů; historické zápisy zachovány jako historie tehdejšího stavu.
+- Nové konkrétní částky pronájmu ani honoráře nebyly uvedeny; nevydávat dosavadní rozpočtové odhady za konečné ceny.
+- Figuríny a další vybavení, finální osnova, provozní kontroly a reklamy zůstávají otevřené. V tomto kroku se upravuje pouze MD dokument; označení místa na webu a v poukazech nebylo měněno.
