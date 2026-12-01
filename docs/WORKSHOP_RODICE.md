@@ -1,10 +1,10 @@
 # Workshop první pomoci pro rodiče
 
 > Průběžný pracovní dokument pro Marka Luskače a navazující práci v repozitáři.
-> Poslední aktualizace: 2026-11-30 (Europe/Prague).
-> Stav: příprava nabídky a ekonomiky; prodej ani rezervace prostoru zatím nejsou potvrzené.
+> Poslední aktualizace: 2026-12-01 (Europe/Prague).
+> Stav: web dokončen; nastavení časů a poukazů SimpleShopu potvrzeno Markem. Rezervace sálu, vybavení a spuštění reklam zatím nepotvrzené.
 > Soubor v repozitáři: docs/WORKSHOP_RODICE.md (marekcollabs-byte/PP-landing).
-> Plánovaná stránka: https://www.prvnipomoc.eu/workshop
+> Prodejní stránka: https://www.prvnipomoc.eu/workshop
 
 ## Jak dokument používat
 
@@ -24,33 +24,34 @@ Workshop navazuje na e-book **První pomoc u dětí** od Bc. Marka Luskače, zdr
 
 Komunikace: přímá, lidská, praktická, odborně přesná. Slibovat konkrétní nácvik; neslibovat zvládnutí každé situace nebo jistotu, že účastník v krizi nezpanikaří.
 
-## 2. Rozhodnutí a informace od Marka
+## 2. Rozhodnutí a informace od Marka — aktuálně k 1. 12. 2026
 
-- Lokalita: Slavkov u Brna; preferovaný malý sál SC Bonaparte, dosud bez rezervace.
-- Jednotná cena pro dvě osoby; druhá pečující osoba v ceně, bez levnějšího samostatného tarifu. Práce ve dvojicích.
-- Domluvený kolega záchranář se zkušeností z výjezdů i dispečinku. Marek chce honorář maximálně 2 000 Kč za termín; konečná dohoda chybí.
-- Oprava kapacity: Marek mínil **6 dvojic = 12 lidí na jednoho instruktora**, nikoliv šest lidí. Při dvou instruktorech odpovídá tento poměr až 12 dvojicím / 24 dospělým; konečná kapacita není schválená.
-- Pro pracovní variantu **10 dvojic = 20 dospělých chce Marek 5 figurín**, tedy jednu na dvě dvojice / čtyři osoby. Dvojice se při nácviku střídají.
-- Figuríny je nutné půjčit v Brně a okolí; osobní cesta do Prahy či Berouna není přijatelná.
-- Pokud budou workshopy pravidelné, Marek zvažuje vlastní figuríny. Na jeho screenshotu Temu je kojenecký model za 1 355 Kč; skutečné vlastnosti a konečná cena nebyly ověřené.
-- Předběžné termíny určené Markem: 8. 1. 2027 a 15. 1. 2027 vždy od 17:00. Cena, minimum a poukazové podmínky nejsou schválené.
+- Termíny: **8. a 15. ledna 2027, vždy 15:00–18:00**, český čas. Původních 17:00–20:00 je překonáno.
+- Cena: **1 990 Kč za balíček až pro dvě dospělé osoby**, konečná; Marek není plátce DPH. Samostatný příchod za stejnou cenu, s pomocí při vytvoření dvojice.
+- Maximum **10 dvojic / 20 dospělých**, dva instruktoři. Požadavek na pět figurín; zápůjčka či koupě zatím nepotvrzena.
+- Marek + domluvený kolega záchranář se zkušeností z výjezdů i dispečinku. Finální dostupnost na oba termíny a honorář do Markova limitu 2 000 Kč ještě nejsou doložené.
+- Plánované místo: malý sál SC Bonaparte, Slavkov u Brna. Připraven e-mail pro pana Sovadinu na oba termíny od 15:00; odeslání ani potvrzení rezervace Marek zatím neoznámil.
+- V ceně je **e-book První pomoc u dětí zdarma**, doručení po potvrzení úhrady. Platby Stripe nebo převod u KB; organizační komunikace přes marekcollabs@gmail.com.
+- Darování: nákup stávající termínové varianty, příslušný poukaz k vytištění po úhradě. Žádné otevřené vouchery, další uplatnění ani oddělený sklad.
+- Minimum **6 plně zaplacených balíčků** na termín. Rozhodnutí o konání nejpozději 7 dní předem: 1. 1. 2027 v 15:00 pro první termín, 8. 1. 2027 v 15:00 pro druhý.
+- Bezplatné storno nejméně 14 dní před začátkem; později náhradník zdarma, přesun dohodou podle dostupnosti. Zákonná práva zachována. Při zrušení pořadatelem celá cena zpět do 14 dní.
+- Příchod s miminkem před nákupem domluvit; nepředpokládat automaticky povolenou přítomnost dětí.
+- Figuríny půjčovat v Brně a okolí; cesty do Prahy/Berouna Marek odmítl. Případná koupě levného modelu zatím jen úvaha.
 
-## 3. Aktuální pracovní návrh — k potvrzení
+## 3. Přehled dokončení
 
-| Parametr | Stav |
+| Oblast | Aktuální stav |
 |---|---|
-| Délka | Návrh 3 hodiny; finální osnova otevřená |
-| Nájemní čas | Model 4 hodiny včetně přípravy a sbalení |
-| Instruktoři | Marek + kolega, oba aktivně vedou nácvik |
-| Pracovní obsazenost | 10 dvojic / 20 dospělých |
-| Potenciální horní kapacita | 12 dvojic / 24 dospělých při poměru 1 : 12; není automaticky potvrzená |
-| Vybavení pro 10 dvojic | 5 figurín; zápůjčka nezajištěná |
-| Cena | Poslední návrh asistenta 1 990 Kč za dvě osoby, Marek zatím nepotvrdil |
-| Minimum pro konání | Určit až po potvrzení všech nákladů |
-| Termíny | Návrh nejprve 2 termíny, další v rezervě |
-| Materiály | Návrh e-booku v ceně |
+| Web /workshop | Dokončené prodejní texty a bonusová sekce, nasazeno 30. 11.; místo poctivě označené jako plánované |
+| Termíny v SimpleShopu | 1. 12. Marek potvrdil připravené datumy a časy |
+| Poukazy | Dvě PNG s časem 15:00–18:00, uložené aktualizované verze; 1. 12. Marek potvrdil připravené poukazy v SimpleShopu |
+| Doručení | Marek otestoval ruční označení úhrady: přišlo potvrzení, voucher a e-book |
+| Stripe | Používán u e-booku; na Markovo přání bez dalšího samostatného testu workshopu |
+| Sál / figuríny / kolega | Finální potvrzení zatím chybí |
+| Osnova | Tříhodinový formát; minutový plán, rozdělení stanovišť a inventář otevřené |
+| Reklamy | Lze připravovat a natáčet; jejich spuštění ani výsledky zatím nebyly potvrzeny |
 
-Předchozí návrh maxima šesti dvojic celkem a ceny 2 990 Kč vycházel z nedorozumění v počtu osob na instruktora. Není aktuálním doporučením.
+Další oddíly o ekonomice a rešerši obsahují historické odhady, nikoli nabídky dodavatelů nebo důkaz ziskovosti.
 
 ## 4. Jednotná cena a dvojice
 
@@ -58,11 +59,11 @@ Jeden zakoupený balíček opravňuje k účasti **dvě dospělé osoby**: rodi�
 
 Pracovní formulace nabídky:
 
-> [CENA ZA DVOJICI] pro vás a druhou pečující osobu. Vezměte partnera, maminku nebo někoho, kdo vám hlídá dítě. Postupy si vyzkoušíte společně.
+> 1 990 Kč pro vás a druhou pečující osobu. Vezměte partnera, maminku nebo někoho, kdo vám hlídá dítě. Postupy si vyzkoušíte společně.
 
 Markův záměr je možnost komunikovat druhou osobu jako „zdarma“. Doporučení asistenta je hlavní cenu jasně spojit se dvěma místy a nepoužívat smyšlenou původní cenu nebo slevu.
 
-**Organizační dilema:** formulace „můžete vzít druhého zdarma“ připouští, že někdo dorazí sám. Pokud mají opravdu všichni pracovat ve dvojicích, musí tomu odpovídat přihlášení a instrukce. Příchod bez doprovodu a případné spojení dvou jednotlivců je zatím otevřený bod.
+**Příchod jednotlivce:** na webu umožněný za stejnou cenu balíčku; lektor pomůže s vytvořením dvojice pro nácvik.
 
 **Jednotka ekonomiky:** 10 prodaných balíčků představuje až 20 dospělých; 12 balíčků až 24 dospělých.
 
@@ -82,7 +83,7 @@ Potvrdit konkrétní nájemní čas, případné předtopení, celkovou cenu, st
 
 ## 6. Pracovní ekonomika jednoho termínu
 
-Cena **1 990 Kč za dvojici je pouze poslední návrh asistenta**. Honorář kolegy do 2 000 Kč je Markův limit. Reklama, materiál a poplatky zůstávají odhady. Daňové postavení pořadatele není potvrzené; případnou výstupní DPH a odpočty by bylo nutné samostatně zapracovat.
+Prodejní cena je **1 990 Kč za dvojici**; Marek potvrdil, že není plátcem DPH. Níže je původní model nákladů, nikoli uzavřený rozpočet. Honorář kolegy do 2 000 Kč je Markův limit; reklama, materiál a poplatky zůstávají odhady.
 
 | Položka | Model |
 |---|---:|
@@ -168,84 +169,52 @@ Tyto ceny nejsou místní nabídkou. Neplánovat osobní cestu pro figuríny do 
 
 Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevřené.
 
-## 9. FAQ — aktuální pracovní základ pro landing page
+## 9. FAQ — aktuální publikovaný základ
 
-Texty představují návrh. Publikovat až po potvrzení ceny, termínů, kapacity, vybavení a podmínek.
+- Co si vyzkouší: dušení, vědomí a dýchání, resuscitaci dítěte, spolupráci a volání 155; dále krvácení, popáleniny a dotazy. Detailní rozsah rozpracovat do osnovy.
+- Pro koho: rodiče, nastávající rodiče, prarodiče a další pečující, bez nutnosti předchozích znalostí.
+- Kdo vede: Marek + kolega záchranář; jméno kolegy a veřejné představení dosud nedodané.
+- Kdy: 8. nebo 15. 1. 2027, 15:00–18:00. Místo plánované SC Bonaparte; rezervaci potvrdit.
+- Kapacita: nejvýše 10 dvojic, dva instruktoři.
+- Cena: 1 990 Kč až pro dva, pomůcky a e-book zdarma v ceně. E-book elektronicky po úhradě.
+- Dárek: kupující vybere konkrétní termín a dostane odpovídající poukaz po úhradě. Kupujícímu chodí organizační zprávy. Jméno hlavního účastníka může doplnit e-mailem s číslem dokladu; druhého účastníka nemusí jmenovat předem.
+- Storno: viz aktuální obchodní podmínky, souhrn v oddílu 2. Přítomnost miminka domluvit před nákupem.
 
-### 1. Co se naučím a skutečně si vyzkouším?
+## 10. Osa spuštění — aktuální úkoly
 
-Na figurínách si procvičíte reakci na dušení, kontrolu vědomí a dýchání a resuscitaci dítěte. Natrénujete si přivolání záchranky a spolupráci ve dvojici. Každý bude zkoušet a dostane zpětnou vazbu. Probereme také krvácení, popáleniny a vaše otázky. Konkrétní rozsah potvrdit podle osnovy.
-
-### 2. Je to vhodné právě pro mě?
-
-Pro nastávající rodiče, rodiče malých dětí, prarodiče a další pečující osoby. Předchozí znalosti nepotřebujete. Druhé místo pro partnera nebo dalšího pečujícího máte v ceně. Pravidla případného příchodu bez doprovodu a s dítětem ještě stanovíme.
-
-### 3. Kdo mě tím provede?
-
-Bc. Marek Luskač, zdravotnický záchranář, autor e-booku První pomoc u dětí a táta, společně s kolegou záchranářem se zkušeností z výjezdů a dispečinku. Jméno a veřejné představení kolegy doplnit po domluvě.
-
-### 4. Kde a kdy to bude?
-
-Plánujeme Slavkov u Brna, malý sál SC Bonaparte, leden 2027. Předběžně 8. a 15. 1. 2027, 17:00–20:00. Rezervace prostoru a finální podoba nabídky ještě nejsou potvrzené.
-
-### 5. Kolik lidí bude ve skupině?
-
-Pracovní varianta je deset dvojic, tedy dvacet dospělých, se dvěma instruktory a pěti figurínami. Marek uvažuje až šest dvojic na instruktora. Konečnou kapacitu a střídání u figurín ještě potvrdíme.
-
-### 6. Kolik to stojí a co je v ceně?
-
-Poslední návrh ceny je 1 990 Kč za dvě osoby; Marek jej zatím nepotvrdil. Navržená cena zahrnuje workshop, pomůcky na místě, nácvik, zpětnou vazbu, dotazy a e-book První pomoc u dětí. Finální obsah balíčku potvrdit.
-
-### 7. Jak to koupím jako dárek?
-
-Plánujeme poukaz pro dvě osoby, který kupující obdrží e-mailem po zaplacení. Výběr termínu, platnost, rezervační lhůtu a kapacitu pro držitele poukazů teprve nastavíme. Prodávat pouze proti reálně zajištěným místům a zabránit dvojímu započítání poukazu a jeho následné rezervace.
-
-### 8. Co když mi termín nevyjde nebo se kurz neuskuteční?
-
-Pracovní návrh: možnost náhradníka a přesunu podle dostupnosti při včasném oznámení. Lhůty nejsou stanovené. Při zrušení pořadatelem nabídnout náhradní termín nebo vrácení celé částky. Minimum účastníků, datum potvrzení, odstoupení a poukazové podmínky upravit před zahájením prodeje.
-
-## 10. Osa spuštění
-
-| Pořadí | Úkol | Stav |
-|---|---|---|
-| 1 | Vybrat město a prostor | Slavkov + preferovaný Bonaparte; rezervace otevřená |
-| 2 | Potvrdit konečnou cenu sálu a nájemní čas | Otevřeno |
-| 3 | Domluvit kolegu, honorář a termíny | Kolega domluvený v principu; detaily otevřené |
-| 4 | Sepsat dostupné figuríny a potřebu případného pronájmu | Otevřeno |
-| 5 | Potvrdit cenu, maximum/minimum a jednotku balíčku | Doporučení v tomto dokumentu; čeká na rozhodnutí |
-| 6 | Vybrat 2 konkrétní lednové termíny | Otevřeno |
-| 7 | Dokončit osnovu, pomůcky a scénáře | Otevřeno |
-| 8 | Nastavit objednávku, kapacitu, platbu, poukazy a podmínky | Otevřeno |
-| 9 | Vytvořit landing page /workshop | Vytvořena obsahová verze bez prodejních formulářů |
-| 10 | Natočit 3 reklamní varianty a ukázku poukazu | Otevřeno |
-| 11 | Ověřit celý nákup na mobilu a měření skutečných plateb | Otevřeno |
-| 12 | Spustit vlastní publikum a lokální propagaci | Zatím nespuštěno |
-| 13 | Vyhodnocovat zaplacené balíčky, CPA a obsazenost | Po spuštění |
-
-Orientační cíl: prodej do 7–10 dní od zajištění hlavních vstupů. Není to potvrzený kalendářní termín.
-
-Pro reklamy: praktický nácvik, dárek pro nastávající rodiče, společná příprava dvou pečujících osob. Ukazovat Marka a skutečný nácvik; vyhnout se přehnaným slibům a strašení.
+| Úkol | Stav |
+|---|---|
+| Web, cena, termíny, kapacita a pravidla | Hotovo v nabídce |
+| Objednávka, poukazy a e-book | Připojeno, doručení ověřeno Markem po ruční úhradě; nové časy a poukazy potvrzeny 1. 12. |
+| Rezervace SC Bonaparte | Poptávkový e-mail připraven; odeslání a odpověď nepotvrzené |
+| Pět figurín a další materiál | Potvrdit dostupnost a celkovou cenu |
+| Druhý instruktor | Potvrdit oba termíny a honorář |
+| Minutová osnova / stanoviště | Dopracovat |
+| Vypnutí testovacího režimu, úklid testů, sklad | Dokončení není samostatně potvrzené |
+| Právní nastavení formuláře | Ověřit informační text GDPR, platební tlačítko a trvalou kopii podmínek u objednávky |
+| Kontrola nákupu z mobilu a měření | Doručení otestováno; počet a hodnota reklamních událostí nebyly asistentem nově auditovány |
+| Reklamy | Připravit/natočit; před spuštěním mít potvrzené hlavní provozní vstupy |
 
 ## 11. Technické návaznosti
 
-- Repozitář: marekcollabs-byte/PP-landing, výchozí větev main.
-- Existující web je statický; nová stránka je v workshop/index.html se samostatným CSS a JS.
-- Plánovaná cesta: /workshop.
-- Prodej přes stávající SimpleShop je pracovní směr, konkrétní nastavení produktu/poukazů se neprovedlo.
-- Při budoucí práci na Meta Pixelu, CAPI nebo měření nákupů nejprve načíst [AGENTS.md](../AGENTS.md) a [META_TRACKING_HANDOFF.md](META_TRACKING_HANDOFF.md).
-- Tento dokument nepřepisuje závěry tracking handoffu. Před zapojením workshopu ověřit správný produkt, skutečnou zaplacenou částku, nákup jako jednu objednávku pro dva a deduplikaci. Neodvozovat počet účastníků z počtu Purchase událostí.
-- V této etapě se mění jen dokumentace; žádné produkční nastavení, ceny ani prodej nejsou nasazené.
+- Repozitář: marekcollabs-byte/PP-landing, main. Web /workshop: workshop/index.html, workshop/workshop.css, workshop/workshop.js.
+- SimpleShop: **jeden prodejní produkt 160410**, formulář **yXEOM**, dvě termínové varianty. Jednotka skladu jeden balíček až pro dva; neplést s dvěma lidmi ani se dvěma způsoby personalizace.
+- Poukazy jsou materiály ke konkrétním variantám, nikoli samostatný rezervační systém. Veřejné stažení z webu bylo odstraněno.
+- Aktuální obrázky: poukaz-2027-01-08-1500.png (Library ID libfile_d837111a000881919a27db7070b24a60), poukaz-2027-01-15-1500.png (libfile_e46e71ed790481919fd39ece7a9c57c0), 2481 × 1749 px, 300 DPI; aktualizace času 30. 11. 2026.
+- Šablona generátoru v repozitáři scripts/generate-workshop-gifts.py ještě obsahuje původní čas; pro nové generování ji nejprve synchronizovat s 15:00–18:00. Aktualizované výstupy vznikly ze změněného pracovního zdroje, jejich kopie se nemají vracet na veřejnou cestu webu.
+- Právní stránky: /workshop/obchodni-podminky (verze 1.3, čas 15:00), /workshop/ochrana-osobnich-udaju. Zdrojové MD bez přípony NAVRH jsou aktuální; NAVRH jsou historické.
+- Při práci na měření nejprve číst [AGENTS.md](../AGENTS.md) a [META_TRACKING_HANDOFF.md](META_TRACKING_HANDOFF.md). Zaslání e-booku samo neověřuje počet událostí Meta. Marek uvedl, že bonus další nákup nevytváří; v tomto úkolu se jeho nastavení nemění a nebyl proveden nový audit událostí.
 
 ## 12. Nejbližší chybějící vstupy
 
-1. Poptat lokální půjčení 5 kojeneckých figurín v Brně; cena a dostupnost nejsou známé.
-2. Sepsat vlastní vybavení Marka a kolegy; vyřešit figuríny pro větší děti a rozdělení stanovišť.
-3. Domluvit s kolegou honorář v Markově limitu 2 000 Kč a dostupnost.
-4. Rezervovat sál a ověřit nájemní čas i účtování topení foyer; model zatím bez úklidu.
-5. Potvrdit délku, kapacitu, cenu a minimální počet prodaných dvojic po doplnění figurín do nákladů.
-6. Vybrat lednová data, pravidla poukazů, přesunů a storna.
-7. Upřesnit účast s dítětem, příchod bez druhé osoby a úpravy nácviku v těhotenství.
-8. Ověřit prodejní poplatky a daňové vstupy; poté přepočítat ekonomiku.
+1. Potvrdit sál na oba termíny včetně času na přípravu před 15:00, ceny a storna.
+2. Zajistit pět figurín v Brně/okolí a sepsat dostupné další pomůcky.
+3. Potvrdit kolegu na oba termíny a honorář.
+4. Uzavřít skutečné náklady; ověřit ekonomiku i při schváleném minimu šesti dvojic.
+5. Dokončit provozní a formulářové kontroly uvedené v oddílu 10.
+6. Připravit reklamy a finální osnovu. Nepředpokládat, že už kampaň běží.
+
+
 
 ## 13. Zdroje z rešerše 2026-11-01
 
@@ -266,6 +235,8 @@ Pro reklamy: praktický nácvik, dárek pro nastávající rodiče, společná p
 Fotografie dodané Markem: IMG_7998.png (ceník Bonaparte), IMG_7999.png (nabídka Temu). Cena z fotografie není nezávisle ověřenou aktuální cenou produktu.
 
 ## 14. Historie změn — 2026-11-01
+
+> Oddíly 14 a následující jsou chronologická historie. Starší návrhy a tehdejší otevřené body nepřepisují aktuální přehled v oddílech 2–12.
 
 - Zahájen návrh předvánočního prodeje workshopů s realizací v lednu 2027; vznikla osa a FAQ.
 - Marek vybral Slavkov a malý sál Bonaparte, jednotnou cenu s druhou osobou v ceně a druhého lektora.
@@ -422,3 +393,12 @@ Tento zápis nahrazuje dřívější plán otevřených voucherů bez termínu. 
 - FAQ: samostatný příchod možný za stejnou cenu s pomocí při spárování; příchod s miminkem vždy předem domluvit před nákupem. Žádné automatické povolení dětí.
 - Marek potvrdil úspěšný test: po ručním označení platby dorazilo potvrzení, voucher a ebook; Stripe znovu testovat nechce. Uvedl rovněž, že bonus nevytváří další nákup. Jde o potvrzení od uživatele; kontrola počtu Meta událostí nebyla v tomto úkolu provedena. Měření ani webhooky nejsou upravovány.
 - Před reklamami zbývá potvrzení sálu, dostupnosti vybavení a kolegy, sjednocení času v SimpleShopu a poukazech, finální kontrola vloženého formuláře a jeho testovacího režimu.
+
+
+## 22. Aktualizace poukazů a potvrzení SimpleShopu — 30. 11. až 1. 12. 2026
+
+- 30. 11. Marek požádal o změnu času na uložených poukazech. Obě PNG byly přegenerovány na **15:00–18:00**, vizuálně zkontrolovány a uloženy jako nové verze původních souborů. Formát, termíny, jmenná pole a ostatní obsah zůstaly zachované.
+- 1. 12. Marek výslovně potvrdil: **„poukazy a datumy v simpleshopu jsou ready“**. Výměna poukazů a sjednocení termínů v SimpleShopu se proto již nevedou jako otevřený úkol. Stav je potvrzení uživatele, nikoli nový přístup do administrace.
+- Dřívější úspěšný test doručení potvrzení, voucheru a e-booku po ručním označení platby zůstává platným zaznamenaným testem. Nový test obou variant po výměně souborů, vypnutí testovacího režimu a úklid testů Marek samostatně nepotvrdil.
+- Rezervace sálu, figuríny, finální dohoda s kolegou, případné odeslání poptávky panu Sovadinovi a spuštění reklam nejsou dosud potvrzené.
+- Na Markův pokyn doplněna tato historie a sjednoceny úvodní přehledy, FAQ a seznam otevřených úkolů; odstraněny rozpory o starém čase, nepotvrzené ceně a nenastaveném prodeji. Tato změna upravuje pouze projektovou dokumentaci, nikoliv web, SimpleShop nebo reklamní účty.
