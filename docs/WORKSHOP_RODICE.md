@@ -411,3 +411,16 @@ Tento zápis nahrazuje dřívější plán otevřených voucherů bez termínu. 
 - Aktualizovány aktuální přehledy a seznam úkolů; historické zápisy zachovány jako historie tehdejšího stavu.
 - Nové konkrétní částky pronájmu ani honoráře nebyly uvedeny; nevydávat dosavadní rozpočtové odhady za konečné ceny.
 - Figuríny a další vybavení, finální osnova, provozní kontroly a reklamy zůstávají otevřené. V tomto kroku se upravuje pouze MD dokument; označení místa na webu a v poukazech nebylo měněno.
+
+
+## 24. Hlavní stránka a přesun e-booku — 6. 12. 2026
+
+- Marek schválil pozastavení všech běžících reklam. Kampaň Meta `PDF_Ebook_PP_děti` byla přes Supermetrics pozastavena a stav `PAUSED` ověřen.
+- Meta nadále vykazuje více nákupů než skutečné úhrady v SimpleShopu (Marek uvedl 1 skutečný nákup oproti 2 vykázaným). ROAS proto nelze považovat za ověřený. Oprava duplicit je samostatný navazující úkol, bez spekulativních změn webhooku.
+- Hlavní doména nově představuje Marka a rozcestník na `/workshop`, `/firmy` a `/ebook`.
+- Původní prodejní stránka e-booku přesunuta na `/ebook`; vzhled, texty a formulář SimpleShop `GXkL5` zachovány. CSS má absolutní cestu a stránka vlastní canonical.
+- Odkaz E-book v patičce workshopu vede na `/ebook`. Ostatní prodejní a právní stránky nejsou obsahově měněny.
+- Nový rozcestník uvádí u workshopu pouze leden 2027: Marek 6. 12. upozornil, že se konkrétní termíny ještě mění. Dříve uvedené dny 8. a 15. 1. nelze pro novou reklamu chápat jako znovu potvrzené. Detail workshopu a SimpleShop jsou samostatné nastavení; ověřit jejich shodu před reklamou.
+- Profil zatím používá monogram místo fotografie, protože v repozitáři není Markova fotografie.
+- Další reklamy na e-book musí odkazovat na `/ebook`. Před opětovným spuštěním starých reklam změnit jejich cílovou adresu; hlavní doména už je rozcestník.
+- Zachován dosavadní Pixel PageView a ověření domény. Nebyl přidán žádný Purchase ani měněn CAPI endpoint.
