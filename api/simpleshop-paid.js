@@ -58,6 +58,13 @@ module.exports = async function handler(req, res) {
     return res.status(401).json({ ok: false, error: 'Unauthorized' });
   }
 
+  // Explicit routing for workshop paid webhooks; existing ebook URLs stay compatible.
+  const product = cleanValue(source.product);
+  if (product && !['ebook', 'workshop'].includes(product)) {
+    return res.status(400).json({ ok: false, error: 'Unknown product' });
+  }
+  const isWorkshop = product === 'workshop';
+
   const pixelId = process.env.META_PIXEL_ID || '1412041910578955';
   const accessToken = process.env.META_CAPI_ACCESS_TOKEN;
   const apiVersion = process.env.META_GRAPH_API_VERSION || 'v26.0';
@@ -109,13 +116,14 @@ module.exports = async function handler(req, res) {
     event_time: Math.floor(Date.now() / 1000),
     event_id: `simpleshop_${orderNumber}`,
     action_source: 'website',
-    event_source_url: 'https://www.prvnipomoc.eu/',
+    event_source_url: isWorkshop ? 'https://www.prvnipomoc.eu/workshop' : 'https://www.prvnipomoc.eu/',
     user_data: userData,
     custom_data: {
       currency,
       value: total,
-      content_name: 'První pomoc u dětí',
-      content_type: 'product'
+      content_name: isWorkshop ? 'Workshop první pomoci pro rodiče' : 'První pomoc u dětí',
+      content_type: 'product',
+      ...(isWorkshop ? { content_ids: ['160410'], content_category: 'workshop' } : {})
     }
   };
 

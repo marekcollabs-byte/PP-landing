@@ -618,3 +618,16 @@ G. No raw PII or secrets are exposed by our application logs or repo.
 ```
 
 Until A-D are proven on a clean window, consider the implementation **functional but not fully reconciled**.
+
+
+## 13. Workshop paid webhook preparation — 2026-12-07
+
+- User screenshot of workshop product settings shows both redirect URLs and both product webhooks empty. This confirms only the product-level setting shown, not global integrations.
+- Current official SimpleShop documentation and live `SimpleShopService.js` were inspected. The service calls `window.fbq('track', 'Purchase', data)` when receiving `SimpleShop-purchase`, at order creation. Its `data.event_id` is the order transaction UUID; it does not supply a fourth-argument `eventID` in the inspected code. Our server uses `simpleshop_<numeric document id>`. These are not a verified deduplicated pair. This identifies a plausible duplicate path, not a complete reconciliation of historical server counts.
+- Do not add a bare global `fbq` to the workshop without controlling this automatic order-created Purchase path. Workshop currently has no Pixel, so this code change does not add a browser Purchase source.
+- `api/simpleshop-paid.js` now accepts optional `product=workshop`. That sets source URL `/workshop`, content name Workshop první pomoci pro rodiče, content_ids ['160410'], and content_category workshop. Missing product retains all existing ebook event fields; explicit ebook is also supported. Unknown product is rejected.
+- Actual total/currency and deterministic event_id remain unchanged. No new dataset, no hardcoded 1990 value, no new idempotency store, no secret changes.
+- Configure only the workshop's Webhook po zaplacení: copy the existing ebook paid-webhook URL privately and append `&product=workshop`. Do NOT populate Webhook po objednání and do NOT blindly add additional paid webhooks to the attached bonus products.
+- Local mocked checks cover old ebook payload compatibility, workshop metadata, CZ money parsing, stable repeated event_id, unknown product rejection, and authentication rejection. Tests do not send events to Meta.
+- External SimpleShop configuration and end-to-end paid conversion verification remain pending. A repeated deterministic ID is not proof of durable idempotency or successful Meta deduplication. No claim of fixed historical duplication.
+- Sources: https://podpora.redbit.cz/navod/nastaveni-trekovacich-a-konverznich-nastroju/ and https://form.simpleshop.cz/prj/js/SimpleShopService.js .
