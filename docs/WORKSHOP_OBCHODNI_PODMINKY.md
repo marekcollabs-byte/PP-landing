@@ -1,6 +1,6 @@
 # Obchodní podmínky workshopu
 
-> Platné od 30. 11. 2026 · Verze 1.3 · Workshop první pomoci pro rodiče
+> Verze 1.4 · Workshop první pomoci pro rodiče
 
 ## Kdo workshop pořádá
 
@@ -49,10 +49,8 @@ Pokud nezaplatíte včas, mohu vám dát dodatečný přiměřený čas na úhra
 
 Workshop se uskuteční při nejméně **6 plně zaplacených balíčcích pro dvojice**. Nejpozději 7 dní před začátkem vám oznámím, zda se bude konat, nebo ho pro nedostatečný zájem ruším.
 
-- U workshopu **8. 1. 2027 v 15:00** vám dám vědět nejpozději **1. 1. 2027 v 15:00**.
-- U workshopu **15. 1. 2027 v 15:00** vám dám vědět nejpozději **8. 1. 2027 v 15:00**.
 
-Všechny časy jsou české. Termín, místo, délku a obsah najdete v nabídce při objednání. Pokyny k příchodu vám pošlu před workshopem.
+Termín, čas začátku a konce, místo, délku a obsah vybraného workshopu najdete v nabídce a objednávce. Časy jsou uvedené v místním čase místa konání. Pokyny k příchodu vám pošlu před workshopem.
 
 ## Když potřebujete zrušit účast nebo změnit termín
 

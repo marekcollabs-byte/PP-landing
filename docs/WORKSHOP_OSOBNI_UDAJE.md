@@ -1,6 +1,6 @@
 # Jak zacházím s vašimi osobními údaji
 
-> Workshop první pomoci pro rodiče · Verze 1.1 · Aktualizováno 23. 11. 2026
+> Workshop první pomoci pro rodiče · Verze 1.2
 
 Údaje z objednávky potřebuji, abych vám mohl zajistit místa, přiřadit platbu, poslat e-book a dát vám vědět vše potřebné k workshopu. Tady najdete přehled toho, co používám, kdo mi s tím pomáhá a jaká máte práva.
 

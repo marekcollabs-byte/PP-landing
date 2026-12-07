@@ -1,8 +1,8 @@
 # Workshop první pomoci pro rodiče
 
 > Průběžný pracovní dokument pro Marka Luskače a navazující práci v repozitáři.
-> Poslední aktualizace: 2026-12-01 (Europe/Prague).
-> Stav: web dokončen; nastavení časů a poukazů SimpleShopu potvrzeno Markem. Sál i finální domluva s kolegou potvrzeny Markem. Vybavení a spuštění reklam zatím nepotvrzené.
+> Poslední aktualizace: 2026-12-07 (Europe/Prague).
+> Stav: finální termíny 8. a 10. ledna 2027; web a právní dokumenty aktualizovány. Sál i kolega potvrzeni. Pět figurín Marek zajistí během týdne; první reklama natočená, spuštění zatím nepotvrzené. SimpleShop a poukazové přílohy je třeba sjednotit zvlášť.
 > Soubor v repozitáři: docs/WORKSHOP_RODICE.md (marekcollabs-byte/PP-landing).
 > Prodejní stránka: https://www.prvnipomoc.eu/workshop
 
@@ -24,16 +24,16 @@ Workshop navazuje na e-book **První pomoc u dětí** od Bc. Marka Luskače, zdr
 
 Komunikace: přímá, lidská, praktická, odborně přesná. Slibovat konkrétní nácvik; neslibovat zvládnutí každé situace nebo jistotu, že účastník v krizi nezpanikaří.
 
-## 2. Rozhodnutí a informace od Marka — aktuálně k 1. 12. 2026
+## 2. Rozhodnutí a informace od Marka — aktuálně k 7. 12. 2026
 
-- Termíny: **8. a 15. ledna 2027, vždy 15:00–18:00**, český čas. Původních 17:00–20:00 je překonáno.
+- Termíny: **8. a 10. ledna 2027**, finální dny potvrdil Marek 7. 12. 2026. Dosavadní čas **15:00–18:00** zůstává na webu a poukazech; Marek neoznámil jeho změnu. Původní druhý termín 15. 1. a původních 17:00–20:00 jsou překonány.
 - Cena: **1 990 Kč za balíček až pro dvě dospělé osoby**, konečná; Marek není plátce DPH. Samostatný příchod za stejnou cenu, s pomocí při vytvoření dvojice.
-- Maximum **10 dvojic / 20 dospělých**, dva instruktoři. Požadavek na pět figurín; zápůjčka či koupě zatím nepotvrzena.
+- Maximum **10 dvojic / 20 dospělých**, dva instruktoři. Požadavek na pět figurín; 7. 12. Marek uvedl, že je zajistí během tohoto týdne. Zajištění zatím není dokončené.
 - Marek + kolega záchranář se zkušeností z výjezdů i dispečinku. **Finální domluvu s kolegou Marek potvrdil 1. 12. 2026 jako vyřešenou.** Přesnou konečnou částku honoráře neuvedl; dřívější limit byl 2 000 Kč za termín.
 - Místo: **malý sál SC Bonaparte, Slavkov u Brna. Marek potvrdil 1. 12. 2026, že sál je zařízený** pro plánované workshopy. Konečnou cenu a podrobnosti pronájmu v konverzaci nedoplnil.
 - V ceně je **e-book První pomoc u dětí zdarma**, doručení po potvrzení úhrady. Platby Stripe nebo převod u KB; organizační komunikace přes marekcollabs@gmail.com.
 - Darování: nákup stávající termínové varianty, příslušný poukaz k vytištění po úhradě. Žádné otevřené vouchery, další uplatnění ani oddělený sklad.
-- Minimum **6 plně zaplacených balíčků** na termín. Rozhodnutí o konání nejpozději 7 dní předem: 1. 1. 2027 v 15:00 pro první termín, 8. 1. 2027 v 15:00 pro druhý.
+- Minimum **6 plně zaplacených balíčků** na termín. Rozhodnutí o konání nejpozději 7 dní předem: 1. 1. 2027 v 15:00 pro první termín, 3. 1. 2027 v 15:00 pro druhý.
 - Bezplatné storno nejméně 14 dní před začátkem; později náhradník zdarma, přesun dohodou podle dostupnosti. Zákonná práva zachována. Při zrušení pořadatelem celá cena zpět do 14 dní.
 - Příchod s miminkem před nákupem domluvit; nepředpokládat automaticky povolenou přítomnost dětí.
 - Figuríny půjčovat v Brně a okolí; cesty do Prahy/Berouna Marek odmítl. Případná koupě levného modelu zatím jen úvaha.
@@ -42,16 +42,16 @@ Komunikace: přímá, lidská, praktická, odborně přesná. Slibovat konkrétn
 
 | Oblast | Aktuální stav |
 |---|---|
-| Web /workshop | Dokončené prodejní texty a bonusová sekce, nasazeno 30. 11.; místo poctivě označené jako plánované |
-| Termíny v SimpleShopu | 1. 12. Marek potvrdil připravené datumy a časy |
-| Poukazy | Dvě PNG s časem 15:00–18:00, uložené aktualizované verze; 1. 12. Marek potvrdil připravené poukazy v SimpleShopu |
+| Web /workshop | Termíny 8. a 10. ledna, 15:00–18:00; potvrzený sál; právní dokumenty bez pevných dat |
+| Termíny v SimpleShopu | Původní nastavení 8. a 15. 1. potvrzeno 1. 12.; nyní změnit druhou variantu na 10. 1. |
+| Poukazy | Opravený PNG pro 10. 1. připraven; jeho nahrání do SimpleShopu zatím nepotvrzené. Čas 15:00–18:00 |
 | Doručení | Marek otestoval ruční označení úhrady: přišlo potvrzení, voucher a e-book |
 | Stripe | Používán u e-booku; na Markovo přání bez dalšího samostatného testu workshopu |
 | Sál SC Bonaparte | Zařízeno, potvrzeno Markem 1. 12. 2026 |
 | Druhý instruktor | Finální domluva hotová, potvrzeno Markem 1. 12. 2026 |
-| Figuríny | Dostupnost a cena zatím nepotvrzené |
+| Figuríny | Marek 7. 12. uvedl, že pět figurín zajistí během týdne; dokončení zatím nepotvrzené |
 | Osnova | Tříhodinový formát; minutový plán, rozdělení stanovišť a inventář otevřené |
-| Reklamy | Lze připravovat a natáčet; jejich spuštění ani výsledky zatím nebyly potvrzeny |
+| Reklamy | První reklama natočená; spuštění zatím nepotvrzené. Staré reklamy e-booku pozastavené |
 
 Další oddíly o ekonomice a rešerši obsahují historické odhady, nikoli nabídky dodavatelů nebo důkaz ziskovosti.
 
@@ -176,7 +176,7 @@ Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevř
 - Co si vyzkouší: dušení, vědomí a dýchání, resuscitaci dítěte, spolupráci a volání 155; dále krvácení, popáleniny a dotazy. Detailní rozsah rozpracovat do osnovy.
 - Pro koho: rodiče, nastávající rodiče, prarodiče a další pečující, bez nutnosti předchozích znalostí.
 - Kdo vede: Marek + kolega záchranář; jméno kolegy a veřejné představení dosud nedodané.
-- Kdy: 8. nebo 15. 1. 2027, 15:00–18:00. Místo SC Bonaparte; zajištění sálu potvrzeno Markem 1. 12. 2026.
+- Kdy: 8. nebo 10. 1. 2027, 15:00–18:00. Místo SC Bonaparte; zajištění sálu potvrzeno Markem 1. 12. 2026.
 - Kapacita: nejvýše 10 dvojic, dva instruktoři.
 - Cena: 1 990 Kč až pro dva, pomůcky a e-book zdarma v ceně. E-book elektronicky po úhradě.
 - Dárek: kupující vybere konkrétní termín a dostane odpovídající poukaz po úhradě. Kupujícímu chodí organizační zprávy. Jméno hlavního účastníka může doplnit e-mailem s číslem dokladu; druhého účastníka nemusí jmenovat předem.
@@ -213,7 +213,7 @@ Přesný minutový program, délka pauzy a konkrétní sada pomůcek jsou otevř
 2. Doplnit konečné částky nákladů do rozpočtu; sál a kolega jsou už domluvené, jejich přesné konečné ceny v dokumentaci nejsou uvedené.
 3. Dokončit provozní a formulářové kontroly uvedené v oddílu 10.
 4. Připravit reklamy a finální osnovu. Nepředpokládat, že už kampaň běží.
-5. Při další úpravě webu a poukazů odstranit již překonané označení místa jako plánovaného. Tento úkol mění jen dokumentaci.
+5. Web již uvádí potvrzený sál. U poukazové přílohy pro 8. 1. ještě ověřit, že neuvádí termín a místo jako předběžné.
 
 
 
@@ -424,3 +424,16 @@ Tento zápis nahrazuje dřívější plán otevřených voucherů bez termínu. 
 - Profil zatím používá monogram místo fotografie, protože v repozitáři není Markova fotografie.
 - Další reklamy na e-book musí odkazovat na `/ebook`. Před opětovným spuštěním starých reklam změnit jejich cílovou adresu; hlavní doména už je rozcestník.
 - Zachován dosavadní Pixel PageView a ověření domény. Nebyl přidán žádný Purchase ani měněn CAPI endpoint.
+
+
+## 25. Finální termíny a opakovaně použitelné dokumenty — 7. 12. 2026
+
+- Marek potvrdil finální termíny **8. a 10. ledna 2027**, potvrzeného kolegu a natočenou první reklamu. Reklamu chce spustit po dokončení přípravy.
+- Pět figurín zajistí během tohoto týdne; nejde zatím o potvrzení hotové zápůjčky nebo nákupu.
+- Web /workshop sjednocen na 8. a 10. ledna, zachován dosavadní čas 15:00–18:00. Odstraněno předběžné označení potvrzeného sálu SC Bonaparte.
+- Obchodní podmínky verze 1.4: odstraněny konkrétní kalendářní termíny, hodiny i datum vydání; zůstává obecné potvrzení konání nejpozději 7 dní před začátkem vybraného workshopu. Údaje o konání určuje nabídka a objednávka. Storno, odstoupení, reklamace a další lhůty se nemění.
+- Ochrana údajů verze 1.2: odstraněno datum aktualizace. Dokument neobsahuje pevné datum ani hodinu workshopu; doby uchování a lhůty pro práva zůstávají.
+- Změny provedeny v publikovaných HTML i jejich zdrojových MD. Historické zápisy a staré návrhy dokumentují původní stav, nepředstavují aktuální prodejní nabídku.
+- Vytvořen opravený PNG poukaz na 10. 1. 2027 (15:00–18:00), bez tvrzení, že termín a místo jsou předběžné. Marek musí nahrát odpovídající přílohu do SimpleShopu.
+- SimpleShop byl při kontrole 7. 12. stále na 8. a 15. 1.; tuto externí administraci webový commit nemění. Ověřit i potvrzovací e-maily a obě poukazové přílohy.
+- Měření a webhooky v tomto kroku beze změny. Nesoulad počtu nákupů v Metě zůstává otevřený.
